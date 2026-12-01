@@ -1,0 +1,2 @@
+En caso de querer ejecutar los códigos, el número 5 "Pruebas de Modelo - MC-DROPOUT" arrojará un error debido a conflicto de nombres.
+El archivo 4 "Entrenamiento MLP - K-FOLD - GradCam" originalmente se llamaba "entrenamiento_kfold_gradcam.py". El archivo 5 accedía a definiciones hechas en dicho archivo para realizar las pruebas.
