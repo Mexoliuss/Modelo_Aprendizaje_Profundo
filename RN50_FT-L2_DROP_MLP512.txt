@@ -1,0 +1,182 @@
+Dispositivo: cuda
+Fine-tuning desde: layer2
+Identidades validas: 8369
+Identidades seleccionadas: 1000
+Imagenes por identidad luego del balanceo: 30
+Imagenes train: 21000
+Imagenes validacion: 4000
+Imagenes test: 5000
+
+Parametros entrenables de ResNet:
+   layer2.0.conv1.weight
+   layer2.0.bn1.weight
+   layer2.0.bn1.bias
+   layer2.0.conv2.weight
+   layer2.0.bn2.weight
+   layer2.0.bn2.bias
+   layer2.0.conv3.weight
+   layer2.0.bn3.weight
+   layer2.0.bn3.bias
+   layer2.0.downsample.0.weight
+   layer2.0.downsample.1.weight
+   layer2.0.downsample.1.bias
+   layer2.1.conv1.weight
+   layer2.1.bn1.weight
+   layer2.1.bn1.bias
+   layer2.1.conv2.weight
+   layer2.1.bn2.weight
+   layer2.1.bn2.bias
+   layer2.1.conv3.weight
+   layer2.1.bn3.weight
+   layer2.1.bn3.bias
+   layer2.2.conv1.weight
+   layer2.2.bn1.weight
+   layer2.2.bn1.bias
+   layer2.2.conv2.weight
+   layer2.2.bn2.weight
+   layer2.2.bn2.bias
+   layer2.2.conv3.weight
+   layer2.2.bn3.weight
+   layer2.2.bn3.bias
+   layer2.3.conv1.weight
+   layer2.3.bn1.weight
+   layer2.3.bn1.bias
+   layer2.3.conv2.weight
+   layer2.3.bn2.weight
+   layer2.3.bn2.bias
+   layer2.3.conv3.weight
+   layer2.3.bn3.weight
+   layer2.3.bn3.bias
+   layer3.0.conv1.weight
+   layer3.0.bn1.weight
+   layer3.0.bn1.bias
+   layer3.0.conv2.weight
+   layer3.0.bn2.weight
+   layer3.0.bn2.bias
+   layer3.0.conv3.weight
+   layer3.0.bn3.weight
+   layer3.0.bn3.bias
+   layer3.0.downsample.0.weight
+   layer3.0.downsample.1.weight
+   layer3.0.downsample.1.bias
+   layer3.1.conv1.weight
+   layer3.1.bn1.weight
+   layer3.1.bn1.bias
+   layer3.1.conv2.weight
+   layer3.1.bn2.weight
+   layer3.1.bn2.bias
+   layer3.1.conv3.weight
+   layer3.1.bn3.weight
+   layer3.1.bn3.bias
+   layer3.2.conv1.weight
+   layer3.2.bn1.weight
+   layer3.2.bn1.bias
+   layer3.2.conv2.weight
+   layer3.2.bn2.weight
+   layer3.2.bn2.bias
+   layer3.2.conv3.weight
+   layer3.2.bn3.weight
+   layer3.2.bn3.bias
+   layer3.3.conv1.weight
+   layer3.3.bn1.weight
+   layer3.3.bn1.bias
+   layer3.3.conv2.weight
+   layer3.3.bn2.weight
+   layer3.3.bn2.bias
+   layer3.3.conv3.weight
+   layer3.3.bn3.weight
+   layer3.3.bn3.bias
+   layer3.4.conv1.weight
+   layer3.4.bn1.weight
+   layer3.4.bn1.bias
+   layer3.4.conv2.weight
+   layer3.4.bn2.weight
+   layer3.4.bn2.bias
+   layer3.4.conv3.weight
+   layer3.4.bn3.weight
+   layer3.4.bn3.bias
+   layer3.5.conv1.weight
+   layer3.5.bn1.weight
+   layer3.5.bn1.bias
+   layer3.5.conv2.weight
+   layer3.5.bn2.weight
+   layer3.5.bn2.bias
+   layer3.5.conv3.weight
+   layer3.5.bn3.weight
+   layer3.5.bn3.bias
+   layer4.0.conv1.weight
+   layer4.0.bn1.weight
+   layer4.0.bn1.bias
+   layer4.0.conv2.weight
+   layer4.0.bn2.weight
+   layer4.0.bn2.bias
+   layer4.0.conv3.weight
+   layer4.0.bn3.weight
+   layer4.0.bn3.bias
+   layer4.0.downsample.0.weight
+   layer4.0.downsample.1.weight
+   layer4.0.downsample.1.bias
+   layer4.1.conv1.weight
+   layer4.1.bn1.weight
+   layer4.1.bn1.bias
+   layer4.1.conv2.weight
+   layer4.1.bn2.weight
+   layer4.1.bn2.bias
+   layer4.1.conv3.weight
+   layer4.1.bn3.weight
+   layer4.1.bn3.bias
+   layer4.2.conv1.weight
+   layer4.2.bn1.weight
+   layer4.2.bn1.bias
+   layer4.2.conv2.weight
+   layer4.2.bn2.weight
+   layer4.2.bn2.bias
+   layer4.2.conv3.weight
+   layer4.2.bn3.weight
+   layer4.2.bn3.bias
+Cantidad de parametros entrenables de ResNet: 23282688
+Cantidad de parametros entrenables de MLP: 1562088
+Epoch 01/20 | Train Loss: 4.6190 | Train Acc: 12.68% | Val Loss: 4.8765 | Val Acc: 9.30%
+Epoch 02/20 | Train Loss: 3.1942 | Train Acc: 34.36% | Val Loss: 4.0023 | Val Acc: 19.55%
+Epoch 03/20 | Train Loss: 2.1397 | Train Acc: 55.30% | Val Loss: 3.5746 | Val Acc: 27.98%
+Epoch 04/20 | Train Loss: 1.3813 | Train Acc: 72.50% | Val Loss: 3.3672 | Val Acc: 31.20%
+Epoch 05/20 | Train Loss: 0.8138 | Train Acc: 83.40% | Val Loss: 3.3557 | Val Acc: 34.90%
+Epoch 06/20 | Train Loss: 0.4689 | Train Acc: 91.50% | Val Loss: 3.5090 | Val Acc: 35.75%
+Epoch 07/20 | Train Loss: 0.2735 | Train Acc: 95.11% | Val Loss: 3.5666 | Val Acc: 36.98%
+Epoch 08/20 | Train Loss: 0.1538 | Train Acc: 97.54% | Val Loss: 3.7934 | Val Acc: 37.85%
+Epoch 09/20 | Train Loss: 0.0966 | Train Acc: 98.73% | Val Loss: 3.7866 | Val Acc: 37.70%
+Epoch 10/20 | Train Loss: 0.0569 | Train Acc: 99.23% | Val Loss: 3.8988 | Val Acc: 39.42%
+Epoch 11/20 | Train Loss: 0.0358 | Train Acc: 99.60% | Val Loss: 3.9749 | Val Acc: 39.42%
+Epoch 12/20 | Train Loss: 0.0266 | Train Acc: 99.72% | Val Loss: 4.1620 | Val Acc: 39.70%
+Epoch 13/20 | Train Loss: 0.0186 | Train Acc: 99.83% | Val Loss: 4.2665 | Val Acc: 39.17%
+Epoch 14/20 | Train Loss: 0.0164 | Train Acc: 99.79% | Val Loss: 4.3428 | Val Acc: 39.23%
+Epoch 15/20 | Train Loss: 0.0144 | Train Acc: 99.82% | Val Loss: 4.2322 | Val Acc: 40.67%
+Epoch 16/20 | Train Loss: 0.0122 | Train Acc: 99.89% | Val Loss: 4.2673 | Val Acc: 41.50%
+Epoch 17/20 | Train Loss: 0.0117 | Train Acc: 99.83% | Val Loss: 4.4908 | Val Acc: 40.00%
+Epoch 18/20 | Train Loss: 0.0115 | Train Acc: 99.80% | Val Loss: 4.5524 | Val Acc: 39.40%
+Epoch 19/20 | Train Loss: 0.0097 | Train Acc: 99.88% | Val Loss: 4.4663 | Val Acc: 39.65%
+Epoch 20/20 | Train Loss: 0.0064 | Train Acc: 99.93% | Val Loss: 4.4248 | Val Acc: 40.65%
+Modelo guardado en: ./Resultados/Fine tunning CelebA/resnet50_mlp_DROP_layer2.pth
+
+============================================================
+RESULTADOS FINALES
+============================================================
+
+Mejores metricas de TRAIN durante el entrenamiento:
+  Mejor accuracy: 99.93% (epoch 20)
+  Menor perdida:  0.0064 (epoch 20)
+
+Mejores metricas de VALIDACION:
+  Mejor accuracy: 41.50% (epoch 16)
+  Menor perdida:  3.3557 (epoch 5)
+
+TEST usando el checkpoint con menor perdida de validacion:
+  Accuracy: 34.28%
+  Perdida:  3.4170
+
+Configuracion:
+  Fine-tuning desde: layer2
+  Identidades: 1000
+  Imagenes por identidad: 30
+  Epochs: 20
+  Tiempo total: 3621.51 segundos (60.36 minutos)
